@@ -1,0 +1,12 @@
+[Settings]
+Name=ignored.from.settings
+Requires=ignored.from.settings
+
+[metadata]
+InternalName=sectioned.charlie
+FriendlyName=Sectioned Charlie // inline comment should be ignored
+Dependency0=core.shared
+Dependency1=visual.pack?
+Tag[0]=ui
+Tag[1]=testing
+Conflicts=ui.breaker

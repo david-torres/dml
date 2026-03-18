@@ -1,0 +1,8 @@
+{
+  "name": "phase1-invalid-runtime",
+  "game": "wotc",
+  "preferredRuntime": "wine",
+  "enabledModIds": [
+    "local.alpha"
+  ]
+}

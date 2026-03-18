@@ -1,0 +1,8 @@
+{
+  "name": "phase1-duplicates",
+  "game": "xcom2",
+  "enabledModIds": [
+    "local.alpha",
+    "local.alpha"
+  ]
+}

@@ -1,0 +1,13 @@
+[ModMetadata]
+ModID: legacy.bravo
+Display_Name: Legacy Bravo
+Summary: Legacy metadata fixture with alternate separators
+SteamID: 333333333
+RequiredMods=core.shared, optional:ui.helper, strategy.tweaks(optional)
+IncompatibleMods=ui.breaker
+Category=campaign
+Categories=quality-of-life; strategy
+ModVersion: 2.4
+
+[Config]
+RequiredMods=ignored.from.other.section

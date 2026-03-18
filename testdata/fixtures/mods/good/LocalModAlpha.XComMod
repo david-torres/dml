@@ -1,0 +1,8 @@
+[mod]
+id=local.alpha
+title=Local Alpha
+description=Primary local fixture mod
+requires[0]=core.shared
+conflicts[0]=ui.breaker
+tags=utility,testing
+version=1.0.0

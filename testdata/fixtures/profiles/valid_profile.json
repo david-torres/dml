@@ -1,0 +1,12 @@
+{
+  "name": "phase1-valid",
+  "game": "wotc",
+  "enabledModIds": [
+    "local.alpha",
+    "core.shared"
+  ],
+  "description": "Fixture profile for happy path validation",
+  "config": {
+    "SkipIntro": "true"
+  }
+}

@@ -1,0 +1,6 @@
+[mod]
+id=local.alpha
+title=Local Alpha
+description=Primary local fixture mod
+requires[0]=core.shared
+tags=utility
